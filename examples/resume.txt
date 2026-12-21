@@ -1,0 +1,2 @@
+Alex Example
+Full stack developer with React, TypeScript, Node.js, PostgreSQL, Docker, and GitHub Actions experience. Built accessible web applications and REST API services.

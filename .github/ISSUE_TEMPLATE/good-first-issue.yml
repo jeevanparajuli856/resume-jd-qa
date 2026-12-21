@@ -1,0 +1,17 @@
+name: good-first-issue
+description: good-first-issue report
+title: "[good-first-issue]: "
+labels: ["good first issue"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true

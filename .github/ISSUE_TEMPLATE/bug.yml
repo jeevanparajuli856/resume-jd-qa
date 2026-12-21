@@ -1,0 +1,17 @@
+name: bug
+description: bug report
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true

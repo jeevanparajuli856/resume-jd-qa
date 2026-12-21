@@ -1,0 +1,44 @@
+{
+  "name": "resume-jd-qa",
+  "version": "0.1.0",
+  "description": "Explainable resume and job-description skill-gap analysis.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "resume-jd-qa": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "src",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "author": "Maheshwari Korra",
+  "keywords": [
+    "resume",
+    "job-description",
+    "skills",
+    "gap-analysis",
+    "career"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maheshwarikorra/resume-jd-qa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/maheshwarikorra/resume-jd-qa/issues"
+  },
+  "homepage": "https://github.com/maheshwarikorra/resume-jd-qa#readme",
+  "dependencies": {
+    "@maahi_korra/envguard": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

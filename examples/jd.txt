@@ -1,0 +1,5 @@
+Senior Full Stack Developer
+Requirements
+React and TypeScript experience.
+GraphQL and Docker experience.
+Node.js services and PostgreSQL.

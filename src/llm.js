@@ -1,0 +1,2 @@
+export function createFixtureLlm() { return { provider: 'fixture', async explainGaps(gaps) { return gaps.map(gap => ({ skill: gap.skill, explanation: `${gap.skill} is a ranked gap because the job description mentions it ${gap.jobMentions} time${gap.jobMentions === 1 ? '' : 's'} and the resume does not mention it.` })); } }; }
+export async function explainGaps(gaps, llm = createFixtureLlm()) { if (!llm || typeof llm.explainGaps !== 'function') throw new TypeError('LLM provider must implement explainGaps(gaps).'); return llm.explainGaps(gaps); }
