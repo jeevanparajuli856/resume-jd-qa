@@ -19,7 +19,13 @@ npm test
 node src/cli.js examples/resume.txt examples/jd.txt
 ```
 
-The command prints JSON with `score`, `matched`, `gaps`, `requiredSkillCount`, and `matchedSkillCount`.
+A second pair compares a platform engineering resume with a matching job description:
+
+```bash
+node src/cli.js examples/platform-resume.txt examples/platform-jd.txt
+```
+
+Each command prints JSON with `score`, `matched`, `gaps`, `requiredSkillCount`, and `matchedSkillCount`.
 
 ## Configuration
 

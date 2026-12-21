@@ -1,0 +1,2 @@
+Sam Sample
+Platform engineer with AWS, Terraform, Kubernetes, Docker, and Python experience. Maintained CI/CD pipelines in GitHub Actions and on-call tooling for internal services.

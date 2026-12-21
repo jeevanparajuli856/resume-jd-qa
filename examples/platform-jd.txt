@@ -1,0 +1,6 @@
+Platform Engineer
+Requirements
+AWS and Terraform experience.
+Kubernetes and Docker in production.
+CI/CD pipelines with GitHub Actions.
+Python scripting and Kafka.
